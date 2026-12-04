@@ -1,6 +1,6 @@
 {
   "cabecalho": {
-    "timestamp": "2026-12-04 07:20 UTC",
+    "timestamp": "2026-12-04 08:20 UTC",
     "fonte": "Kraken OHLC — interval=1440 (diario) e interval=10080 (semanal)",
     "indicadores": "RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial",
     "nota": "a linha \"eventos:\" existe so no bloco diario; no semanal ela se chama \"eventos_semanal:\""
@@ -8,17 +8,17 @@
   "diario": {
     "BTC/USD": {
       "timeframe": "diario",
-      "preco_atual": 51098.5,
+      "preco_atual": 50371.9,
       "vela_atual_em_formacao": "sim",
       "candle_atual_data": "2026-12-04",
       "candle_atual_open": 52760.7,
       "candle_atual_high": 53518.3,
-      "candle_atual_low": 50918.5,
-      "candle_atual_close_provisorio": 51098.5,
-      "candle_atual_var_pct_desde_abertura": -3.15,
+      "candle_atual_low": 50101,
+      "candle_atual_close_provisorio": 50371.9,
+      "candle_atual_var_pct_desde_abertura": -4.53,
       "ema89": 71290.52,
       "posicao_vs_ema89": "abaixo",
-      "distancia_ema89_pct": -28.32,
+      "distancia_ema89_pct": -29.34,
       "rsi_length": 21,
       "rsi_fechado": 22.33,
       "dmi_di_length": 28,
@@ -34,10 +34,10 @@
       "distancia_ema89_fechada_atr": 5.8,
       "atr14": 3195.04,
       "atr14_pct": 6.06,
-      "rsi_provisorio": 20.96,
-      "di_plus_provisorio": 11.6,
-      "di_minus_provisorio": 35.05,
-      "adx_provisorio": 29.83,
+      "rsi_provisorio": 20.41,
+      "di_plus_provisorio": 11.48,
+      "di_minus_provisorio": 35.48,
+      "adx_provisorio": 29.85,
       "candle_fechado_1": "data=2026-12-03 open=58865.90 high=59557.20 low=50731.90 close=52760.70 direcao=baixa corpo=6105.20 sombra_sup=691.30 sombra_inf=2028.80 volume=21714.7477 ema89=71290.52 rsi=22.33 di_plus=11.99 di_minus=36.23 adx=29.33",
       "candle_fechado_2": "data=2026-12-02 open=59636.30 high=60682.30 low=58719.90 close=58865.80 direcao=baixa corpo=770.50 sombra_sup=1046.00 sombra_inf=145.90 volume=3581.6844 ema89=71711.65 rsi=28.93 di_plus=13.47 di_minus=29.51 adx=28.82",
       "candle_fechado_3": "data=2026-12-01 open=59538.00 high=61457.40 low=59200.10 close=59636.30 direcao=alta corpo=98.30 sombra_sup=1821.10 sombra_inf=337.90 volume=5096.5209 ema89=72003.60 rsi=30.00 di_plus=13.84 di_minus=29.65 adx=28.61",
@@ -58,7 +58,7 @@
       "niveis_manuais_suporte_mais_proximo_provisorio": "nenhuma",
       "niveis_manuais_suporte_distancia_atr_provisoria": null,
       "niveis_manuais_resistencia_mais_proxima_provisoria": "faixa_57700_58900",
-      "niveis_manuais_resistencia_distancia_atr_provisoria": 2.07,
+      "niveis_manuais_resistencia_distancia_atr_provisoria": 2.29,
       "niveis_manuais_faixa_do_preco_provisoria": "nenhuma",
       "niveis_manuais_suporte_alcancado_pela_minima_provisorio": "nenhuma",
       "niveis_manuais_resistencia_alcancada_pela_maxima_provisoria": "nenhuma",
@@ -66,16 +66,16 @@
       "niveis_manuais_faixas_corroboradas": "14 de 14",
       "niveis_manuais_faixas_sem_zona": [],
       "zonas_candidatas_a_faixa": "nenhuma",
-      "fracao_periodo_decorrida": 0.306,
+      "fracao_periodo_decorrida": 0.348,
       "volume_parcial": "sim",
-      "volume_atual": 2850.9275,
+      "volume_atual": 3706.2042,
       "volume_ultima_fechada": 21714.7477,
       "volume_media20": 5612.9381,
       "volume_vs_media_pct": 286.87,
       "volume_referencia": "ultima_vela_fechada",
       "volume_classificacao": "expansao_forte",
       "volume_tendencia_3_fechadas": "irregular",
-      "trades_vela_atual": 77618,
+      "trades_vela_atual": 98029,
       "estrutura_preco": "LH_LL",
       "estrutura_tendencia": "baixa",
       "estrutura_ultimo_topo": "LH",
@@ -94,10 +94,10 @@
       "sombra_inf_pct_range": 22.99,
       "sombra_sup_vs_corpo": 0.11,
       "sombra_inf_vs_corpo": 0.33,
-      "candle_atual_corpo_pct_range": 63.94,
-      "candle_atual_sombra_sup_pct_range": 29.14,
-      "candle_atual_sombra_inf_pct_range": 6.92,
-      "candle_atual_sombra_sup_vs_corpo": 0.46,
+      "candle_atual_corpo_pct_range": 69.9,
+      "candle_atual_sombra_sup_pct_range": 22.17,
+      "candle_atual_sombra_inf_pct_range": 7.93,
+      "candle_atual_sombra_sup_vs_corpo": 0.32,
       "candle_atual_sombra_inf_vs_corpo": 0.11,
       "eventos": "nenhum cruzamento nesta vela",
       "mediana_corpo_20": 702.4,
@@ -119,9 +119,9 @@
         "queda_com_expansao_de_volume"
       ],
       "zonas_automaticas_total": 3,
-      "zona_auto_1": "id=usd|diario|z85 tipo=suporte status=candidata estado=abaixo score=49 estrutural=54948.818460-55251.181540 operacional=54301.239682-55898.760318 centro=55100.000000 toques=2 rejeicoes=1 role_reversal=nao dist_pct=-7.26 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
-      "zona_auto_2": "id=usd|diario|z75 tipo=suporte status=ativa estado=abaixo score=60 estrutural=57625.121277-57854.878723 operacional=56941.239682-58538.760318 centro=57740.000000 toques=2 rejeicoes=1 role_reversal=nao dist_pct=-11.50 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim",
-      "zona_auto_3": "id=usd|diario|z67 tipo=suporte status=ativa estado=abaixo score=75 estrutural=57910.617774-59192.982226 operacional=57782.947470-59380.468105 centro=58581.707788 toques=3 rejeicoes=2 role_reversal=nao dist_pct=-12.77 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim",
+      "zona_auto_1": "id=usd|diario|z85 tipo=suporte status=candidata estado=abaixo score=49 estrutural=54948.818460-55251.181540 operacional=54301.239682-55898.760318 centro=55100.000000 toques=2 rejeicoes=1 role_reversal=nao dist_pct=-8.58 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
+      "zona_auto_2": "id=usd|diario|z75 tipo=suporte status=ativa estado=abaixo score=60 estrutural=57625.121277-57854.878723 operacional=56941.239682-58538.760318 centro=57740.000000 toques=2 rejeicoes=1 role_reversal=nao dist_pct=-12.76 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim",
+      "zona_auto_3": "id=usd|diario|z67 tipo=suporte status=ativa estado=abaixo score=75 estrutural=57910.617774-59192.982226 operacional=57782.947470-59380.468105 centro=58581.707788 toques=3 rejeicoes=2 role_reversal=nao dist_pct=-14.01 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim",
       "confluencia_entrada": [],
       "confluencia_pullback": [],
       "riscos_tecnicos": [
@@ -251,7 +251,7 @@
           "cruzamento_confirmado": true,
           "volume_contexto": "acima_da_media_na_epoca",
           "volume_relativo_mediano": 3.87,
-          "distancia_preco_atual_pct": -7.262250453720507,
+          "distancia_preco_atual_pct": -8.580943738656984,
           "confluencia_nivel_manual": false,
           "confluencia_faixa_manual": false,
           "confluencia_resistencia_macro": false,
@@ -301,7 +301,7 @@
           "cruzamento_confirmado": true,
           "volume_contexto": "acima_da_media_na_epoca",
           "volume_relativo_mediano": 2.38,
-          "distancia_preco_atual_pct": -11.502424662279182,
+          "distancia_preco_atual_pct": -12.76082438517492,
           "confluencia_nivel_manual": false,
           "confluencia_faixa_manual": true,
           "confluencia_resistencia_macro": false,
@@ -351,7 +351,7 @@
           "cruzamento_confirmado": true,
           "volume_contexto": "acima_da_media_na_epoca",
           "volume_relativo_mediano": 2.38,
-          "distancia_preco_atual_pct": -12.773966601863918,
+          "distancia_preco_atual_pct": -14.014285512733817,
           "confluencia_nivel_manual": false,
           "confluencia_faixa_manual": true,
           "confluencia_resistencia_macro": false,
@@ -378,17 +378,17 @@
   "semanal": {
     "BTC/USD": {
       "timeframe": "semanal",
-      "preco_atual": 51098.5,
+      "preco_atual": 50371.9,
       "vela_atual_em_formacao": "sim",
       "candle_atual_data": "2026-12-03",
       "candle_atual_open": 58865.9,
       "candle_atual_high": 59557.2,
-      "candle_atual_low": 50731.9,
-      "candle_atual_close_provisorio": 51098.5,
-      "candle_atual_var_pct_desde_abertura": -13.2,
+      "candle_atual_low": 50101,
+      "candle_atual_close_provisorio": 50371.9,
+      "candle_atual_var_pct_desde_abertura": -14.43,
       "ema89": 78300.49,
       "posicao_vs_ema89": "abaixo",
-      "distancia_ema89_pct": -34.74,
+      "distancia_ema89_pct": -35.67,
       "rsi_length": 14,
       "rsi_fechado": 33.69,
       "dmi_di_length": 14,
@@ -411,10 +411,10 @@
       "ema89_semanal_evento_id": null,
       "atr14": 6521.93,
       "atr14_pct": 11.08,
-      "rsi_provisorio": 28.67,
-      "di_plus_provisorio": 13.99,
-      "di_minus_provisorio": 37.31,
-      "adx_provisorio": 27.21,
+      "rsi_provisorio": 28.28,
+      "di_plus_provisorio": 13.89,
+      "di_minus_provisorio": 37.73,
+      "adx_provisorio": 27.24,
       "candle_fechado_1": "data=2026-11-26 open=60368.60 high=62139.10 low=57756.50 close=58865.80 direcao=baixa corpo=1502.80 sombra_sup=1770.50 sombra_inf=1109.30 volume=29274.0407 ema89=78300.49 rsi=33.69 di_plus=15.44 di_minus=32.91 adx=26.30",
       "candle_fechado_2": "data=2026-11-19 open=62984.50 high=64520.30 low=55100.00 close=60368.60 direcao=baixa corpo=2615.90 sombra_sup=1535.80 sombra_inf=5268.60 volume=39202.1840 ema89=78742.19 rsi=34.79 di_plus=16.22 di_minus=34.57 adx=25.80",
       "candle_fechado_3": "data=2026-11-12 open=73928.50 high=74115.60 low=61970.30 close=62984.60 direcao=baixa corpo=10943.90 sombra_sup=187.10 sombra_inf=1014.30 volume=31698.6465 ema89=79159.77 rsi=36.71 di_plus=18.04 di_minus=30.27 adx=25.29",
@@ -435,7 +435,7 @@
       "niveis_manuais_suporte_mais_proximo_provisorio": "nenhuma",
       "niveis_manuais_suporte_distancia_atr_provisoria": null,
       "niveis_manuais_resistencia_mais_proxima_provisoria": "faixa_57700_58900",
-      "niveis_manuais_resistencia_distancia_atr_provisoria": 1.01,
+      "niveis_manuais_resistencia_distancia_atr_provisoria": 1.12,
       "niveis_manuais_faixa_do_preco_provisoria": "nenhuma",
       "niveis_manuais_suporte_alcancado_pela_minima_provisorio": "nenhuma",
       "niveis_manuais_resistencia_alcancada_pela_maxima_provisoria": "faixa_57700_58900",
@@ -443,16 +443,16 @@
       "niveis_manuais_faixas_corroboradas": "14 de 14",
       "niveis_manuais_faixas_sem_zona": [],
       "zonas_candidatas_a_faixa": "nenhuma",
-      "fracao_periodo_decorrida": 0.187,
+      "fracao_periodo_decorrida": 0.193,
       "volume_parcial": "sim",
-      "volume_atual": 24565.6752,
+      "volume_atual": 25420.9519,
       "volume_ultima_fechada": 29274.0407,
       "volume_media20": 17964.1642,
       "volume_vs_media_pct": 62.96,
       "volume_referencia": "ultima_vela_fechada",
       "volume_classificacao": "expansao_forte",
       "volume_tendencia_3_fechadas": "irregular",
-      "trades_vela_atual": 527891,
+      "trades_vela_atual": 548302,
       "volume_semana_dias_fechados": 1,
       "volume_semana_soma_dias_fechados": 21714.7477,
       "volume_semanas_anteriores_mesmos_dias_media": 3772.7037,
@@ -473,11 +473,11 @@
       "sombra_inf_pct_range": 25.31,
       "sombra_sup_vs_corpo": 1.18,
       "sombra_inf_vs_corpo": 0.74,
-      "candle_atual_corpo_pct_range": 88.01,
-      "candle_atual_sombra_sup_pct_range": 7.83,
-      "candle_atual_sombra_inf_pct_range": 4.15,
-      "candle_atual_sombra_sup_vs_corpo": 0.09,
-      "candle_atual_sombra_inf_vs_corpo": 0.05,
+      "candle_atual_corpo_pct_range": 89.82,
+      "candle_atual_sombra_sup_pct_range": 7.31,
+      "candle_atual_sombra_inf_pct_range": 2.86,
+      "candle_atual_sombra_sup_vs_corpo": 0.08,
+      "candle_atual_sombra_inf_vs_corpo": 0.03,
       "eventos_semanal": "nenhum cruzamento nesta vela",
       "mediana_corpo_20": 1929.05,
       "contexto_antes_do_trio": "alta",
@@ -496,12 +496,12 @@
         "queda_com_expansao_de_volume"
       ],
       "zonas_automaticas_total": 6,
-      "zona_auto_1": "id=usd|semanal|z45 tipo=suporte status=enfraquecida estado=abaixo score=70 estrutural=51784.903500-53226.096500 operacional=51717.917500-53293.082500 centro=52505.500000 toques=6 rejeicoes=3 role_reversal=sim dist_pct=-2.68 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
-      "zona_auto_2": "id=usd|semanal|z50 tipo=suporte status=enfraquecida estado=abaixo score=62 estrutural=52242.903500-53889.396500 operacional=52270.157750-53862.142250 centro=53066.150000 toques=3 rejeicoes=3 role_reversal=nao dist_pct=-3.71 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
-      "zona_auto_3": "id=usd|semanal|z69 tipo=suporte status=ativa estado=abaixo score=87 estrutural=56051.903500-56704.096500 operacional=55532.330000-57223.670000 centro=56378.000000 toques=4 rejeicoes=3 role_reversal=nao dist_pct=-9.36 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
-      "zona_auto_4": "id=usd|semanal|z68 tipo=suporte status=enfraquecida estado=em_teste score=66 estrutural=50110.203500-50762.396500 operacional=49679.755500-51192.844500 centro=50436.300000 toques=7 rejeicoes=3 role_reversal=sim dist_pct=1.31 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
-      "zona_auto_5": "id=usd|semanal|z23 tipo=suporte status=enfraquecida estado=acima score=83 estrutural=47905.016347-49405.983653 operacional=47912.643103-49371.911421 centro=48642.277262 toques=4 rejeicoes=3 role_reversal=sim dist_pct=5.05 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
-      "zona_auto_6": "id=usd|semanal|z67 tipo=resistencia status=enfraquecida estado=acima score=70 estrutural=46673.903500-47326.096500 operacional=46295.000000-47705.000000 centro=47000.000000 toques=7 rejeicoes=3 role_reversal=sim dist_pct=8.72 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
+      "zona_auto_1": "id=usd|semanal|z68 tipo=suporte status=enfraquecida estado=em_teste score=66 estrutural=50110.203500-50762.396500 operacional=49679.755500-51192.844500 centro=50436.300000 toques=7 rejeicoes=3 role_reversal=sim dist_pct=-0.13 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
+      "zona_auto_2": "id=usd|semanal|z45 tipo=suporte status=enfraquecida estado=abaixo score=70 estrutural=51784.903500-53226.096500 operacional=51717.917500-53293.082500 centro=52505.500000 toques=6 rejeicoes=3 role_reversal=sim dist_pct=-4.06 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
+      "zona_auto_3": "id=usd|semanal|z50 tipo=suporte status=enfraquecida estado=abaixo score=62 estrutural=52242.903500-53889.396500 operacional=52270.157750-53862.142250 centro=53066.150000 toques=3 rejeicoes=3 role_reversal=nao dist_pct=-5.08 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
+      "zona_auto_4": "id=usd|semanal|z23 tipo=suporte status=enfraquecida estado=acima score=83 estrutural=47905.016347-49405.983653 operacional=47912.643103-49371.911421 centro=48642.277262 toques=4 rejeicoes=3 role_reversal=sim dist_pct=3.56 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
+      "zona_auto_5": "id=usd|semanal|z67 tipo=resistencia status=enfraquecida estado=acima score=70 estrutural=46673.903500-47326.096500 operacional=46295.000000-47705.000000 centro=47000.000000 toques=7 rejeicoes=3 role_reversal=sim dist_pct=7.17 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
+      "zona_auto_6": "id=usd|semanal|z44 tipo=suporte status=enfraquecida estado=acima score=75 estrutural=44449.509767-46149.490233 operacional=44620.007500-45978.992500 centro=45299.500000 toques=4 rejeicoes=3 role_reversal=nao dist_pct=11.20 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao",
       "confluencia_entrada": [
         "estrutura_de_alta_preservada"
       ],
@@ -601,6 +601,57 @@
       },
       "zonas_automaticas": [
         {
+          "id": "usd|semanal|z68",
+          "tipo": "suporte",
+          "tipo_confirmado": "suporte",
+          "ultimo_role_reversal_em": 1722470400,
+          "status": "enfraquecida",
+          "estado_atual": "em_teste",
+          "centro": 50436.3,
+          "limites_estruturais": {
+            "inferior": 50110.203499639356,
+            "superior": 50762.39650036065
+          },
+          "limites_operacionais": {
+            "inferior": 49679.7555,
+            "superior": 51192.84450000001
+          },
+          "score": 66,
+          "score_bruto": 78,
+          "fator_penalidade": 0.85,
+          "penalidades": [
+            "rompida_2x_sem_reacao"
+          ],
+          "numero_toques": 7,
+          "numero_rejeicoes": 3,
+          "forca_reacao_atr": 2.33,
+          "primeiro_toque": 1616630400,
+          "ultimo_toque": 1722470400,
+          "velas_desde_ultimo_toque": 121,
+          "timeframes_confirmando": [
+            "semanal"
+          ],
+          "role_reversal": true,
+          "cruzamento_confirmado": true,
+          "volume_contexto": "normal",
+          "volume_relativo_mediano": 0.85,
+          "distancia_preco_atual_pct": -0.12768581359061124,
+          "confluencia_nivel_manual": false,
+          "confluencia_faixa_manual": false,
+          "confluencia_resistencia_macro": false,
+          "confluencia_manual_qualquer": false,
+          "membros": [
+            {
+              "time": 1616630400,
+              "preco": 50436.3,
+              "tipo": "fundo"
+            }
+          ],
+          "velasComScoreAlto": 11,
+          "velasEnfraquecida": 10,
+          "ultimaVelaAvaliada": 1795651200
+        },
+        {
           "id": "usd|semanal|z45",
           "tipo": "suporte",
           "tipo_confirmado": "suporte",
@@ -635,7 +686,7 @@
           "cruzamento_confirmado": true,
           "volume_contexto": "acima_da_media_na_epoca",
           "volume_relativo_mediano": 1.23,
-          "distancia_preco_atual_pct": -2.679719267505309,
+          "distancia_preco_atual_pct": -4.063574292217003,
           "confluencia_nivel_manual": false,
           "confluencia_faixa_manual": false,
           "confluencia_resistencia_macro": false,
@@ -689,7 +740,7 @@
           "cruzamento_confirmado": false,
           "volume_contexto": "normal",
           "volume_relativo_mediano": 1,
-          "distancia_preco_atual_pct": -3.7079192668019094,
+          "distancia_preco_atual_pct": -5.077153703443721,
           "confluencia_nivel_manual": false,
           "confluencia_faixa_manual": false,
           "confluencia_resistencia_macro": false,
@@ -703,106 +754,6 @@
             {
               "time": 1720051200,
               "preco": 53563.3,
-              "tipo": "fundo"
-            }
-          ],
-          "velasComScoreAlto": 11,
-          "velasEnfraquecida": 10,
-          "ultimaVelaAvaliada": 1795651200
-        },
-        {
-          "id": "usd|semanal|z69",
-          "tipo": "suporte",
-          "tipo_confirmado": "suporte",
-          "ultimo_role_reversal_em": null,
-          "status": "ativa",
-          "estado_atual": "abaixo",
-          "centro": 56378,
-          "limites_estruturais": {
-            "inferior": 56051.90349963935,
-            "superior": 56704.09650036065
-          },
-          "limites_operacionais": {
-            "inferior": 55532.33,
-            "superior": 57223.67
-          },
-          "score": 87,
-          "score_bruto": 87,
-          "fator_penalidade": 1,
-          "penalidades": [],
-          "numero_toques": 4,
-          "numero_rejeicoes": 3,
-          "forca_reacao_atr": 1.64,
-          "primeiro_toque": 1714003200,
-          "ultimo_toque": 1795046400,
-          "velas_desde_ultimo_toque": 1,
-          "timeframes_confirmando": [
-            "semanal"
-          ],
-          "role_reversal": false,
-          "cruzamento_confirmado": true,
-          "volume_contexto": "acima_da_media_na_epoca",
-          "volume_relativo_mediano": 1.77,
-          "distancia_preco_atual_pct": -9.364468409663344,
-          "confluencia_nivel_manual": false,
-          "confluencia_faixa_manual": false,
-          "confluencia_resistencia_macro": false,
-          "confluencia_manual_qualquer": false,
-          "membros": [
-            {
-              "time": 1714003200,
-              "preco": 56378,
-              "tipo": "fundo"
-            }
-          ],
-          "velasComScoreAlto": 11,
-          "velasEnfraquecida": 0,
-          "ultimaVelaAvaliada": 1795651200
-        },
-        {
-          "id": "usd|semanal|z68",
-          "tipo": "suporte",
-          "tipo_confirmado": "suporte",
-          "ultimo_role_reversal_em": 1722470400,
-          "status": "enfraquecida",
-          "estado_atual": "em_teste",
-          "centro": 50436.3,
-          "limites_estruturais": {
-            "inferior": 50110.203499639356,
-            "superior": 50762.39650036065
-          },
-          "limites_operacionais": {
-            "inferior": 49679.7555,
-            "superior": 51192.84450000001
-          },
-          "score": 66,
-          "score_bruto": 78,
-          "fator_penalidade": 0.85,
-          "penalidades": [
-            "rompida_2x_sem_reacao"
-          ],
-          "numero_toques": 7,
-          "numero_rejeicoes": 3,
-          "forca_reacao_atr": 2.33,
-          "primeiro_toque": 1616630400,
-          "ultimo_toque": 1722470400,
-          "velas_desde_ultimo_toque": 121,
-          "timeframes_confirmando": [
-            "semanal"
-          ],
-          "role_reversal": true,
-          "cruzamento_confirmado": true,
-          "volume_contexto": "normal",
-          "volume_relativo_mediano": 0.85,
-          "distancia_preco_atual_pct": 1.312943257138206,
-          "confluencia_nivel_manual": false,
-          "confluencia_faixa_manual": false,
-          "confluencia_resistencia_macro": false,
-          "confluencia_manual_qualquer": false,
-          "membros": [
-            {
-              "time": 1616630400,
-              "preco": 50436.3,
               "tipo": "fundo"
             }
           ],
@@ -843,7 +794,7 @@
           "cruzamento_confirmado": true,
           "volume_contexto": "acima_da_media_na_epoca",
           "volume_relativo_mediano": 1.69,
-          "distancia_preco_atual_pct": 5.0495636221624824,
+          "distancia_preco_atual_pct": 3.555801321353983,
           "confluencia_nivel_manual": false,
           "confluencia_faixa_manual": false,
           "confluencia_resistencia_macro": false,
@@ -904,7 +855,7 @@
           "cruzamento_confirmado": true,
           "volume_contexto": "acima_da_media_na_epoca",
           "volume_relativo_mediano": 1.23,
-          "distancia_preco_atual_pct": 8.720212765957447,
+          "distancia_preco_atual_pct": 7.17425531914894,
           "confluencia_nivel_manual": false,
           "confluencia_faixa_manual": false,
           "confluencia_resistencia_macro": false,
@@ -919,6 +870,60 @@
           "velasComScoreAlto": 11,
           "velasEnfraquecida": 10,
           "ultimaVelaAvaliada": 1795651200
+        },
+        {
+          "id": "usd|semanal|z44",
+          "tipo": "suporte",
+          "tipo_confirmado": "suporte",
+          "ultimo_role_reversal_em": null,
+          "status": "enfraquecida",
+          "estado_atual": "acima",
+          "centro": 45299.5,
+          "limites_estruturais": {
+            "inferior": 44449.50976705385,
+            "superior": 46149.49023294615
+          },
+          "limites_operacionais": {
+            "inferior": 44620.0075,
+            "superior": 45978.9925
+          },
+          "score": 75,
+          "score_bruto": 75,
+          "fator_penalidade": 1,
+          "penalidades": [],
+          "numero_toques": 4,
+          "numero_rejeicoes": 3,
+          "forca_reacao_atr": 3.02,
+          "primeiro_toque": 1644451200,
+          "ultimo_toque": 1707350400,
+          "velas_desde_ultimo_toque": 146,
+          "timeframes_confirmando": [
+            "semanal"
+          ],
+          "role_reversal": false,
+          "cruzamento_confirmado": true,
+          "volume_contexto": "acima_da_media_na_epoca",
+          "volume_relativo_mediano": 1.38,
+          "distancia_preco_atual_pct": 11.19747458581221,
+          "confluencia_nivel_manual": false,
+          "confluencia_faixa_manual": false,
+          "confluencia_resistencia_macro": false,
+          "confluencia_manual_qualquer": false,
+          "membros": [
+            {
+              "time": 1701907200,
+              "preco": 44699,
+              "tipo": "topo"
+            },
+            {
+              "time": 1644451200,
+              "preco": 45900,
+              "tipo": "topo"
+            }
+          ],
+          "velasComScoreAlto": 11,
+          "velasEnfraquecida": 10,
+          "ultimaVelaAvaliada": 1795651200
         }
       ]
     }
@@ -926,5 +931,5 @@
   "gatilhos_ativos": [
     "usd_perde_64600"
   ],
-  "timestamp": "2026-12-04 07:20 UTC"
+  "timestamp": "2026-12-04 08:20 UTC"
 }
