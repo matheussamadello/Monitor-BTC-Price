@@ -1,4 +1,4 @@
-timestamp: 2026-12-13 07:20 UTC
+timestamp: 2026-12-13 08:20 UTC
 fonte: Kraken OHLC — interval=1440 (diario) e interval=10080 (semanal)
 indicadores: RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial
 nota: campos *_fechado usam apenas velas fechadas; *_provisorio inclui a vela em formacao
@@ -8,13 +8,13 @@ nota: a linha "eventos:" existe so no bloco diario; no semanal ela se chama "eve
 
 BTC/USD
 timeframe: diario
-preco_atual: 48471.70
+preco_atual: 48472.50
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-13
 candle_atual_open: 47602.70
 candle_atual_high: 48700.00
 candle_atual_low: 47581.50
-candle_atual_close_provisorio: 48471.70
+candle_atual_close_provisorio: 48472.50
 candle_atual_var_pct_desde_abertura: 1.83
 ema89: 66820.20
 posicao_vs_ema89: abaixo
@@ -75,16 +75,16 @@ niveis_manuais_faixas_corroboradas: 14 de 14
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.306
+fracao_periodo_decorrida: 0.347
 volume_parcial: sim
-volume_atual: 881.3533
+volume_atual: 948.0128
 volume_ultima_fechada: 3750.5792
 volume_media20: 8246.8754
 volume_vs_media_pct: -54.52
 volume_referencia: ultima_vela_fechada
 volume_classificacao: contracao_forte
 volume_tendencia_3_fechadas: decrescente
-trades_vela_atual: 28539
+trades_vela_atual: 32058
 
 estrutura_preco: LH_LL
 estrutura_tendencia: baixa
@@ -104,8 +104,8 @@ sombra_sup_pct_range: 48.90
 sombra_inf_pct_range: 1.31
 sombra_sup_vs_corpo: 0.98
 sombra_inf_vs_corpo: 0.03
-candle_atual_corpo_pct_range: 77.69
-candle_atual_sombra_sup_pct_range: 20.41
+candle_atual_corpo_pct_range: 77.76
+candle_atual_sombra_sup_pct_range: 20.34
 candle_atual_sombra_inf_pct_range: 1.90
 candle_atual_sombra_sup_vs_corpo: 0.26
 candle_atual_sombra_inf_vs_corpo: 0.02
@@ -137,13 +137,13 @@ deterioracao_tendencia: estrutura_de_baixa, perda_de_suporte_confirmada, di_minu
 
 BTC/USD
 timeframe: semanal
-preco_atual: 48471.70
+preco_atual: 48472.50
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-10
 candle_atual_open: 50428.10
 candle_atual_high: 50428.10
 candle_atual_low: 45623.80
-candle_atual_close_provisorio: 48471.70
+candle_atual_close_provisorio: 48472.50
 candle_atual_var_pct_desde_abertura: -3.88
 ema89: 77681.14
 posicao_vs_ema89: abaixo
@@ -211,16 +211,16 @@ niveis_manuais_faixas_corroboradas: 14 de 14
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.472
+fracao_periodo_decorrida: 0.478
 volume_parcial: sim
-volume_atual: 15868.7153
+volume_atual: 15935.3748
 volume_ultima_fechada: 103565.6621
 volume_media20: 22674.1627
 volume_vs_media_pct: 356.76
 volume_referencia: ultima_vela_fechada
 volume_classificacao: expansao_forte
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 441108
+trades_vela_atual: 444627
 volume_semana_dias_fechados: 3
 volume_semana_soma_dias_fechados: 14987.3620
 volume_semanas_anteriores_mesmos_dias_media: 17343.2574
@@ -244,9 +244,9 @@ sombra_sup_pct_range: 3.67
 sombra_inf_pct_range: 51.59
 sombra_sup_vs_corpo: 0.08
 sombra_inf_vs_corpo: 1.15
-candle_atual_corpo_pct_range: 40.72
+candle_atual_corpo_pct_range: 40.71
 candle_atual_sombra_sup_pct_range: 0.00
-candle_atual_sombra_inf_pct_range: 59.28
+candle_atual_sombra_inf_pct_range: 59.29
 candle_atual_sombra_sup_vs_corpo: 0.00
 candle_atual_sombra_inf_vs_corpo: 1.46
 
